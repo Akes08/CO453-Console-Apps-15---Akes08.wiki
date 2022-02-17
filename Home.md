@@ -1,0 +1,12 @@
+# Akes Ali: Home Page 
+## Student ID: {22012359}
+
+## Course: {Software Engineering}
+Here are the apps 1-5 for CO453
+
+## CO452 Lesson : {Fri 13:00 Derek}
+1. [App21-01-Distance Converter](https://github.com/BNU-CO452/bluej-apps21-Akes08/wiki/App-211)   
+2. [App21-02-BMI Calculator](https://github.com/BNU-CO452/bluej-apps21-Akes08/wiki/App-212-Grade)   
+3. [App21-03-Student Marks](https://github.com/BNU-CO452/bluej-apps21-Akes08/wiki/App-213-Product)
+4. [App21-04-Social Network](https://github.com/BNU-CO452/bluej-apps21-Akes08/wiki/App-214-Stock)
+5. [App21-05-RPG game]()
