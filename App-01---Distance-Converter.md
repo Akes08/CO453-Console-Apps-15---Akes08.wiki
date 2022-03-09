@@ -60,6 +60,9 @@ and the system display a sensible error message and prompts the user again.
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
+
+![screen shot 3](https://github.com/Akes08/CO453-Console-Apps-15---Akes08/blob/master/ConsoleAppProject/App01/screenshot%203.PNG)
+
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
 
