@@ -63,6 +63,8 @@ If choices of distance units are 1 to 3 then entering 4 should lead to an error 
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
 
+![Screen Shot 4](https://github.com/Akes08/CO453-Console-Apps-15---Akes08/blob/master/ConsoleAppProject/App01/screenshot%204.PNG)
+
 ## Feature Testing
 ### Unit Testing (50% of Testing)
 For the advanced features there should be 6 unit tests and the screen shot below should be replaced to show all 6 tests.
