@@ -86,8 +86,8 @@ For the advanced features there should be 6 unit tests and the screen shot below
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. A GUI could be used to improve user experience
+2. A feature to allow conversions to be done back to back without having to exit the program each time
+3. Storage could be added to allow the user to use previous conversions
+4. A feature could be added to allow the user to go back if they select the wrong units
+5. A feature could be added where the user can exit the program on request instead of forcing them to exit
