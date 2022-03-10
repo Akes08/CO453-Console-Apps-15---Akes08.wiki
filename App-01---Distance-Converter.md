@@ -41,7 +41,8 @@ Only one of the the following features is required to achieve an outstanding app
 *The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
 ![Activity Diagram](https://github.com/Akes08/CO453-Console-Apps-15---Akes08/blob/master/ConsoleAppProject/App01/Activity%20diagram.PNG)
 ### Class Diagram
-*The student should add a Class diagram of their completed App01 here*
+![Class Diagram](https://github.com/Akes08/CO453-Console-Apps-15---Akes08/blob/master/ConsoleAppProject/App01/Class%20diagram.PNG)
+
 
 ## Required Screen Shots
 ### Screen Shot 1 
