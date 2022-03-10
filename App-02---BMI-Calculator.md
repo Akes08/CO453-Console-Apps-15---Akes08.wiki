@@ -76,8 +76,26 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ### Black Box **OR** Unit Tests 
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Underweight min | height = 1.625, weight = 45.5 | BMI = 17 |  |  |
-| 02 | Underweight max | height = 1.625, weight = 47.1 | BMI = 18 |  |  |
+| 01 | Underweight | height = 5'4, weight = 45.5kg | BMI = 17 | 17 | Correct result |
+| 02 | Underweight | height = 5'6, weight = 50kg | BMI = 17 | 17 | Correct result |
+| 03 | Underweight | height = 5'8, weight = 54.5kg | BMI = 18 | 18 | Correct result |
+| 04 | Underweight | height = 5'10, weight = 56.8kg | BMI = 18 | 18 | Correct result |
+| 05 | Healthy | height = 5'3, weight = 54.5kg | BMI = 21 | 21 | Correct result |
+| 06 | Healthy | height = 5'5, weight = 59.1kg | BMI = 21 | 21 | Correct result |
+| 07 | Healthy | height = 5'7, weight = 65.9kg | BMI = 22 | 22 | Correct result |
+| 08 | Healthy | height = 5'9, weight = 61.4kg | BMI = 20 | 20 | Correct result |
+| 09 | Overweight | height = 5'6, weight = 70.5kg | BMI = 25 | 25 | Correct result |
+| 10 | Overweight | height = 5'9, weight = 81.8kg | BMI = 26 | 26 | Correct result |
+| 11 | Overweight | height = 6'0, weight = 90.9kg | BMI = 27 | 27 | Correct result |
+| 12 | Overweight | height = 6'2, weight = 97.7kg | BMI = 27 | 27 | Correct result |
+| 13 | Obese | height = 5'5, weight = 84.1kg | BMI = 30 | 30 | Correct result |
+| 14 | Obese | height = 5'8, weight = 93.1kg | BMI = 31 | 31 | Correct result |
+| 15 | Obese | height = 5'11, weight = 97.7kg | BMI = 30 | 30 | Correct result |
+| 16 | Obese | height = 5'7, weight = 90.9kg | BMI = 31 | 31 | Correct result |
+| 17 | Extremely Obese | height = 5'0, weight = 93.2kg | BMI = 40 | 40 | Correct result |
+| 18 | Extremely Obese | height = 5'0, weight = 95.5kg | BMI = 41 | 41 | Correct result |
+| 19 | Extremely Obese | height = 5'0, weight = 97.7kg | BMI = 42 | 42 | Correct result |
+| 20 | Extremely Obese | height = 5'1, weight = 97.7kg | BMI = 40 | 40 | Correct result |
 
 *The student should either create a table of Black Box tests which tests the lowest and highest values for each health category and for each unit system (Metric and Imperial) (24 tests) OR should create 24 Unit tests*     
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
