@@ -39,8 +39,8 @@ The first version of this application will allow a tutor to enter a single mark 
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. A feature could be added to allow more students to be added or removed
+2. An update feature could be added to update students grades
+3. Storage could be added to save students grades
+4. There could be a more specific system where modules are shown so the grades are specific to each module
+5. A GUI could be added to make it easier for the user
