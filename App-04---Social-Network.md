@@ -45,7 +45,7 @@ The user can:-
 ![screenshot 9](https://github.com/Akes08/CO453-Console-Apps-15---Akes08/blob/master/ConsoleAppProject/App04/Screenshot9.PNG)
 
 ### Black Box Testing
-| Test | Expected outcome | pass/fail |
+| Test | Expected outcome | Pass/Fail |
 | :----: | :----: | ---- |
 | Display menu | Menu is displayed | Passed |
 | Post message | Uploaded the message | Passed |
