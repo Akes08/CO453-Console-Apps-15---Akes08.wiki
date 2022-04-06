@@ -45,7 +45,19 @@ The user can:-
 ![screenshot 9](https://github.com/Akes08/CO453-Console-Apps-15---Akes08/blob/master/ConsoleAppProject/App04/Screenshot9.PNG)
 
 ### Black Box Testing
-*NONE*
+| Test | Expected outcome | pass/fail |
+| :----: | :----: | ---- |
+| Display menu | Menu is displayed | Passed |
+| Post message | Uploaded the message | Passed |
+| Post Image | Uploaded the image | Passed |
+| Add a comment | Comment added to selected post | Passed |
+| Display posts by author | All posts shown from chosen author | Passed |
+| Display all posts | All posts displayed | Passed |
+| Remove post | Selected post removed | Passed |
+| Like post | Selected post liked | Passed |
+| Unlike post | Selected post unliked | Passed |
+| Quit | application quitted | Passed |
+
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. Add a GUI to make it more user friendly
