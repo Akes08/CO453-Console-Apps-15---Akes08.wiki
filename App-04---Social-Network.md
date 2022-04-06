@@ -56,7 +56,7 @@ The user can:-
 | Remove post | Selected post removed | Passed |
 | Like post | Selected post liked | Passed |
 | Unlike post | Selected post unliked | Passed |
-| Quit | application quitted | Passed |
+| Quit | Application quitted | Passed |
 
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
