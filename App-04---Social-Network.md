@@ -25,14 +25,25 @@ The user can:-
 ## Outstanding Features
 9. Web Version or Web Front End
 10. Save posts in a database
+
 ## Design
 ### UML: Use Case Diagram (16 marks)
-*to be inserted by the student*
+![Use Case Diagram](https://github.com/Akes08/CO453-Console-Apps-15---Akes08/blob/master/ConsoleAppProject/App04/UseCaseDiagram.PNG)
+
 ### UML: Class Diagram (14 marks)
-*to be replaced by the student*
-![Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App04%20Inheritance.jpg)
+![Class Diagram](https://github.com/Akes08/CO453-Console-Apps-15---Akes08/blob/master/ConsoleAppProject/App04/ClassDiagram.PNG)
+
 ## Testing (18 marks)
-*Just add a screen shot of the 9 features listed*
+![screenshot 1](https://github.com/Akes08/CO453-Console-Apps-15---Akes08/blob/master/ConsoleAppProject/App04/Screenshot1.PNG)
+![screenshot 2](https://github.com/Akes08/CO453-Console-Apps-15---Akes08/blob/master/ConsoleAppProject/App04/Screenshot2.PNG)
+![screenshot 3](https://github.com/Akes08/CO453-Console-Apps-15---Akes08/blob/master/ConsoleAppProject/App04/Screenshot3.PNG)
+![screenshot 4](https://github.com/Akes08/CO453-Console-Apps-15---Akes08/blob/master/ConsoleAppProject/App04/Screenshot4.PNG)
+![screenshot 5](https://github.com/Akes08/CO453-Console-Apps-15---Akes08/blob/master/ConsoleAppProject/App04/Screenshot5.PNG)
+![screenshot 6](https://github.com/Akes08/CO453-Console-Apps-15---Akes08/blob/master/ConsoleAppProject/App04/Screenshot6.PNG)
+![screenshot 7](https://github.com/Akes08/CO453-Console-Apps-15---Akes08/blob/master/ConsoleAppProject/App04/Screenshot7.PNG)
+![screenshot 8](https://github.com/Akes08/CO453-Console-Apps-15---Akes08/blob/master/ConsoleAppProject/App04/Screenshot8.PNG)
+![screenshot 9](https://github.com/Akes08/CO453-Console-Apps-15---Akes08/blob/master/ConsoleAppProject/App04/Screenshot9.PNG)
+
 ### Black Box Testing
 *NONE*
 ## Evaluation (10 Marks)
