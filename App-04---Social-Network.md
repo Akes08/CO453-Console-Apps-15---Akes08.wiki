@@ -37,8 +37,8 @@ The user can:-
 *NONE*
 ## Evaluation (10 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Add a GUI to make it more user friendly
+2. A system to add accounts for users can be added
+3. A feature to allow the user to upload videos could be added as a lot of other social medias allow this
+4. A feature to hide posts could be added where the user could hide the post and and unhide when they want
+5. Reporting could be added so that users can't upload offensive images or messages
